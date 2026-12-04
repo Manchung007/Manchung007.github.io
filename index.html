@@ -47,6 +47,18 @@
     a { color:var(--blue); }
     footer { max-width:1120px; margin:0 auto; padding:18px 24px 35px; color:#718090; font-size:.86rem; text-align:center; }
     @media (max-width:760px) { .nav { align-items:flex-start; flex-direction:column; } .hero { padding:34px 28px; grid-template-columns:1fr; } .photo { width:118px; height:118px; } .grid, .two-col { grid-template-columns:1fr; } section { padding:25px; } }
+    .card figure { margin:-21px -21px 16px -17px; padding:14px; background:#fff; border-bottom:1px solid var(--line); border-radius:0 9px 0 0; }
+    .card figure a { display:block; }
+    .card figure img { display:block; width:100%; height:260px; object-fit:contain; }
+    .card figcaption, .news-card figcaption { margin-top:8px; font-size:.78rem; color:#6b7a88; line-height:1.4; }
+    @media (max-width:700px){ .card figure img{height:auto;} }
+    .news-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:20px; }
+    .news-card { border:1px solid var(--line); border-radius:9px; overflow:hidden; background:#fcfdff; }
+    .news-card img { display:block; width:100%; height:240px; object-fit:cover; object-position:top; }
+    .news-card .body { padding:16px 18px 18px; }
+    .news-card h3 { margin:0 0 6px; font-size:1.05rem; }
+    .news-card .date { font-size:.85rem; color:var(--teal); font-weight:600; margin:0 0 8px; }
+    .news-card p { margin:0 0 8px; color:#4d5e6c; font-size:.95rem; }
   </style>
 </head>
 <body>
@@ -91,18 +103,22 @@
       <h2>Research</h2>
       <div class="grid">
         <article class="card">
+          <figure><a href="images/research-deuteration-nc2023.jpg" target="_blank" rel="noopener"><img src="images/research-deuteration-nc2023.jpg" alt="DPA-BO isotopologues with site-selective deuteration and their NMR spectra" loading="lazy"></a><figcaption><em>Nat. Commun.</em> 2023, 14, 6418, Fig. 1 (CC BY 4.0) · <a href="https://doi.org/10.1038/s41467-023-42019-6" target="_blank" rel="noopener">DOI</a></figcaption></figure>
           <h3>Site-Selective Deuteration and Device Stability</h3>
           <p>We prepare isotopologues that differ only in the site of deuteration and compare them in the same device structure. Deuterating the acceptor of a TADF sensitizer, as well as the donor, raised the LT<sub>90</sub> of blue devices from about 12 h to 23.4 h (<em>Nat. Commun.</em> 2023). Similar studies cover MR-TADF emitters, TTU hosts and exciplex-forming hosts.</p>
         </article>
         <article class="card">
+          <figure><a href="images/research-excited-state-nc2024.jpg" target="_blank" rel="noopener"><img src="images/research-excited-state-nc2024.jpg" alt="Phosphorus-donor design of BNCz-NPO and BNCz-NPS for fast RISC" loading="lazy"></a><figcaption><em>Nat. Commun.</em> 2024, 15, 6175, Fig. 1 (CC BY 4.0) · <a href="https://doi.org/10.1038/s41467-024-50370-5" target="_blank" rel="noopener">DOI</a></figcaption></figure>
           <h3>Excited-State Design of Narrowband Emitters</h3>
           <p>We modify MR-TADF emitters to speed up reverse intersystem crossing while keeping narrowband emission. Phosphorus-containing donors raised the RISC rate about 20-fold, giving pure-blue devices with 37.6% EQE (<em>Nat. Commun.</em> 2024). Rigid carbonyl-fused cores extended LT<sub>70</sub> from 24.9 h to 151.6 h (<em>Adv. Mater.</em> 2025).</p>
         </article>
         <article class="card">
+          <figure><a href="images/research-ml-cej2026.jpg" target="_blank" rel="noopener"><img src="images/research-ml-cej2026.jpg" alt="Machine-learning-guided design strategy for the DPAC-DB emitter" loading="lazy"></a><figcaption><em>Chem. Eng. J.</em> 2026, Scheme 1 · <a href="https://doi.org/10.1016/j.cej.2026.183802" target="_blank" rel="noopener">DOI</a></figcaption></figure>
           <h3>Machine Learning for Materials Design</h3>
           <p>A database of more than 400 MR-TADF emitters supports models that predict the singlet–triplet gap and photoluminescence quantum yield. A model-guided double-boron emitter gave devices with 35.6% EQE (<em>Chem. Eng. J.</em> 2026). The same approach has been used to screen donor–acceptor pairs for organic solar cells and passivation molecules for perovskite cells.</p>
         </article>
         <article class="card">
+          <figure><a href="images/research-gisans-ees2024.jpg" target="_blank" rel="noopener"><img src="images/research-gisans-ees2024.jpg" alt="2D GISANS patterns and fitted line cuts of PM6:d-Y6 films" loading="lazy"></a><figcaption><em>Energy Environ. Sci.</em> 2024, GISANS of PM6:d-Y6 films · <a href="https://doi.org/10.1039/d4ee02961e" target="_blank" rel="noopener">DOI</a></figcaption></figure>
           <h3>Film Morphology and Neutron Scattering</h3>
           <p>Deuterium labelling gives neutron-scattering contrast in amorphous organic films. With deuterated Y6, GISANS resolved acceptor aggregates of about 10 nm in PM6:Y6 blends (<em>Nat. Commun.</em> 2024), which we related to deep traps (<em>Energy Environ. Sci.</em> 2024). We now use deuterated hosts to study phase separation and energy transfer in co-evaporated OLED films.</p>
         </article>
@@ -176,41 +192,28 @@
     </section>
 
 <section id="news">
-<h2>News &amp; Activities</h2>
-  
-<ul>
-  <li>
-    <a href="news-teachers-day-2026.html">
-      Teacher’s Day Celebration
-    </a>
-  </li>
-
-  <li>
-    <a href="news-visiting-scholar-yuliar-firdaus.html">
-      Visiting Scholar Seminar: Emerging Photovoltaics and Interface Engineering
-    </a>
-  </li>
-</ul>
-    <p>
-      <strong>15 September 2026</strong> · We were delighted to host
-      Dr. Yuliar Firdaus from the Research Center for Electronics,
-      National Research and Innovation Agency (BRIN), Indonesia, for a seminar entitled
-      <em>“From Exciton Dynamics to Carbon-Based Extraction: Advancing Interface Engineering in Emerging Photovoltaics.”</em>
-    </p>
-
-    <p>
-      The seminar explored long exciton diffusion lengths in non-fullerene acceptors
-      for organic photovoltaics, as well as carbon-contact perovskite solar cells,
-      interfacial passivation, charge extraction, and stability engineering.
-    </p>
-
-    <p>
-      <a href="news-visiting-scholar-yuliar-firdaus.html">
-        Read the seminar summary →
-      </a>
-    </p>
-  </article>
-</section>
+      <h2>News &amp; Activities</h2>
+      <div class="news-grid">
+        <article class="news-card">
+          <a href="news-visiting-scholar-yuliar-firdaus.html"><img src="images/news-seminar.jpg" alt="Seminar poster for Dr. Yuliar Firdaus" loading="lazy"></a>
+          <div class="body">
+            <p class="date">15 September 2026</p>
+            <h3><a href="news-visiting-scholar-yuliar-firdaus.html">Visiting Scholar Seminar: Emerging Photovoltaics and Interface Engineering</a></h3>
+            <p>Dr. Yuliar Firdaus (Research Center for Electronics, BRIN, Indonesia) presented “From Exciton Dynamics to Carbon-Based Extraction: Advancing Interface Engineering in Emerging Photovoltaics”, covering exciton diffusion in non-fullerene acceptors and carbon-contact perovskite solar cells.</p>
+            <p><a href="news-visiting-scholar-yuliar-firdaus.html">Read the seminar summary →</a></p>
+          </div>
+        </article>
+        <article class="news-card">
+          <a href="news-teachers-day-2026.html"><img src="images/news-teachers-day.jpg" alt="Group photo at the Teacher’s Day celebration" loading="lazy"></a>
+          <div class="body">
+            <p class="date">Teacher’s Day 2026</p>
+            <h3><a href="news-teachers-day-2026.html">Teacher’s Day Celebration</a></h3>
+            <p>Celebrating Teacher’s Day with friends and colleagues.</p>
+            <p><a href="news-teachers-day-2026.html">See the photos →</a></p>
+          </div>
+        </article>
+      </div>
+    </section>
     
     <section id="openings">
       <h2>Open Positions</h2>
