@@ -36,6 +36,8 @@
     .pub { padding:18px 0; border-bottom:1px solid var(--line); }
     .pub:last-child { border-bottom:0; padding-bottom:0; }
     .pub-title { color:var(--navy); font-weight:700; }
+    .pub-authors { font-size:.95rem; margin-top:4px; }
+    .pub-role { display:inline-block; margin-top:6px; font-size:.78rem; background:#eaf4fb; color:var(--navy); border-radius:4px; padding:1px 8px; }
     .journal { font-style:italic; color:var(--blue); }
     .note { background:var(--soft); border-left:4px solid var(--blue); padding:15px 18px; border-radius:7px; color:#385069; }
     .two-col { display:grid; grid-template-columns:1.15fr .85fr; gap:28px; }
@@ -80,66 +82,97 @@
 
     <section id="about">
       <h2>About</h2>
-      <p class="lead">Kobe Man-Chung Tang is an Associate Professor at the Institute for Materials Research, Shenzhen International Graduate School, Tsinghua University. His research integrates molecular design, excited-state photophysics, nanoscale structural characterization, and device engineering to develop efficient and operationally robust organic optoelectronic technologies.</p>
-      <p class="lead">The group focuses on molecular vibration and isotope engineering for stable organic light-emitting diodes, advanced luminescent materials including phosphorescent and thermally activated delayed fluorescence systems, and the use of deuterium-enabled neutron scattering to resolve nanoscale morphology in organic photovoltaics.</p>
+      <p class="lead">Kobe Man-Chung Tang is an Associate Professor at the Institute for Materials Research, Tsinghua Shenzhen International Graduate School (SIGS). He received his PhD from The University of Hong Kong and carried out doctoral and postdoctoral research on luminescent gold(III) and platinum(II) complexes for organic light-emitting diodes (OLEDs) with Professor Vivian W.-W. Yam. He joined Tsinghua SIGS in 2021 and holds an NSFC Excellent Young Scientists Fund (Overseas) grant.</p>
+      <p class="lead">His group studies the emitting layer of OLEDs, in particular the stability of blue devices. The work combines site-selective deuteration, excited-state design of emitters, machine-learning-assisted screening and structural analysis of evaporated films, and the group carries each design from calculation and synthesis to photophysics and device lifetime testing. The same synthetic and morphology methods are applied to organic and perovskite solar cells.</p>
+      <p class="lead">He has published 90 papers, including work in <em>Nature Photonics</em>, <em>Chemical Reviews</em>, <em>Nature Communications</em>, <em>Advanced Materials</em>, <em>Energy &amp; Environmental Science</em> and the <em>Journal of the American Chemical Society</em>. Seven are ESI Highly Cited Papers.</p>
     </section>
 
     <section id="research">
       <h2>Research</h2>
       <div class="grid">
         <article class="card">
-          <h3>Isotopic Engineering and Vibration Control</h3>
-          <p>Selective deuteration is used to regulate high-frequency molecular vibrations, reduce non-radiative losses, and retard degradation pathways in organic semiconductors under optical and electrical excitation.</p>
+          <h3>Site-Selective Deuteration and Device Stability</h3>
+          <p>We prepare isotopologues that differ only in the site of deuteration and compare them in the same device structure. Deuterating the acceptor of a TADF sensitizer, as well as the donor, raised the LT<sub>90</sub> of blue devices from about 12 h to 23.4 h (<em>Nat. Commun.</em> 2023). Similar studies cover MR-TADF emitters, TTU hosts and exciplex-forming hosts.</p>
         </article>
         <article class="card">
-          <h3>Advanced OLED Materials and Photophysics</h3>
-          <p>We design and study phosphorescent, TADF, multi-resonance TADF, exciplex, and circularly polarized emitters, with emphasis on deep-blue efficiency, color purity, and operational stability.</p>
+          <h3>Excited-State Design of Narrowband Emitters</h3>
+          <p>We modify MR-TADF emitters to speed up reverse intersystem crossing while keeping narrowband emission. Phosphorus-containing donors raised the RISC rate about 20-fold, giving pure-blue devices with 37.6% EQE (<em>Nat. Commun.</em> 2024). Rigid carbonyl-fused cores extended LT<sub>70</sub> from 24.9 h to 151.6 h (<em>Adv. Mater.</em> 2025).</p>
         </article>
         <article class="card">
-          <h3>Organic Photovoltaics and Neutron Scattering</h3>
-          <p>Deuterium labeling creates neutron-scattering contrast for non-destructive studies of donor–acceptor intermixing, phase separation, vertical composition profiles, and morphology evolution in bulk-heterojunction solar cells.</p>
+          <h3>Machine Learning for Materials Design</h3>
+          <p>A database of more than 400 MR-TADF emitters supports models that predict the singlet–triplet gap and photoluminescence quantum yield. A model-guided double-boron emitter gave devices with 35.6% EQE (<em>Chem. Eng. J.</em> 2026). The same approach has been used to screen donor–acceptor pairs for organic solar cells and passivation molecules for perovskite cells.</p>
         </article>
         <article class="card">
-          <h3>Device Physics and Degradation</h3>
-          <p>We investigate the interplay among excitons, polarons, interfaces, molecular packing, and thermal or electrical stress to establish molecular and device-level design rules for reliable optoelectronics.</p>
+          <h3>Film Morphology and Neutron Scattering</h3>
+          <p>Deuterium labelling gives neutron-scattering contrast in amorphous organic films. With deuterated Y6, GISANS resolved acceptor aggregates of about 10 nm in PM6:Y6 blends (<em>Nat. Commun.</em> 2024), which we related to deep traps (<em>Energy Environ. Sci.</em> 2024). We now use deuterated hosts to study phase separation and energy transfer in co-evaporated OLED films.</p>
         </article>
       </div>
     </section>
 
     <section id="publications">
       <h2>Selected Publications</h2>
-      <p class="note">A complete and continuously updated publication record is available through the <a href="https://scholar.google.com/citations?user=AVUPEiIAAAAJ&hl=zh-TW" target="_blank" rel="noopener">Google Scholar profile</a>. The full list of 90 publications (2008–2027) is available on the Complete List page. * marks the corresponding author.</p>
-      <p><a class="button" style="display:inline-block; background:var(--blue); color:#fff;" href="publications.html">View Complete Publications List</a></p>
-      <div class="pub">
-        <div class="pub-title">Deep-Blue Through-Space Charge-Transfer MR-TADF Emitters With Anthracene Linkers for Narrowband Fluorescent OLEDs</div>
-        <div>X. Song, C. Wang, X. Tang, M. Ng, S. S. Chen, <b>M.-C. Tang*</b></div>
-        <div class="journal"><em>Adv. Opt. Mater.</em> 2026, 14, e71374. <a href="https://doi.org/10.1002/adom.71374" target="_blank" rel="noopener">doi:10.1002/adom.71374</a></div>
-      </div>
-      <div class="pub">
-        <div class="pub-title">Green-Emitting Exciplex Organic Light Emitting Diodes Based on Heptazine Derivative with Low-Efficiency Roll-Off</div>
-        <div>S.-J. Li, D. Miyajima, Y. Chen, F. Gao, F.-C. Kong, P. C. Y. Chow, S. S. Chen, P. Li, <b>M.-C. Tang*</b></div>
-        <div class="journal"><em>Adv. Opt. Mater.</em> 2026, 14, e02916. <a href="https://doi.org/10.1002/adom.202502916" target="_blank" rel="noopener">doi:10.1002/adom.202502916</a></div>
-      </div>
+      <p class="note">Ten representative papers as first or corresponding author. * corresponding author; † co-first author. The full list of 90 publications is on the <a href="publications.html">Complete List</a> page; see also <a href="https://scholar.google.com/citations?user=AVUPEiIAAAAJ&hl=zh-TW" target="_blank" rel="noopener">Google Scholar</a>.</p>
       <div class="pub">
         <div class="pub-title">Enhancing the Operational Lifetime of OLEDs Through the Modulation of Rigidity and Excited-State Properties</div>
-        <div>Y. M. Hu, M. Ng, X. Tang, C. Wang, Y. Huang, X. Zhu, P. Li, S. S. Chen, <b>M.-C. Tang*</b></div>
-        <div class="journal"><em>Adv. Mater.</em> 2025, 37, e10828. <a href="https://doi.org/10.1002/adma.202510828" target="_blank" rel="noopener">doi:10.1002/adma.202510828</a></div>
+        <div class="pub-authors">Y. M. Hu, M. Ng, X. Tang, C. Wang, Y. Huang, X. Zhu, P. Li, S. S. Chen, <b>M.-C. Tang*</b></div>
+        <div class="journal"><em>Adv. Mater.</em> <b>2025</b>, <em>37</em>, e10828. <a href="https://doi.org/10.1002/adma.202510828" target="_blank" rel="noopener">doi:10.1002/adma.202510828</a></div>
+        <div class="pub-role">Corresponding author</div>
       </div>
       <div class="pub">
         <div class="pub-title">Superharmonic proton motion in high-energy-density organic electrodes for aqueous zinc batteries</div>
-        <div>B. Li, J. Ma, K. Yang, Y. Li, M. Ng, Y. Ma, X. An, X. Cheng, J. Mi, <b>M.-C. Tang*</b>, Y.-B. He, F. Kang</div>
-        <div class="journal"><em>Nat. Commun.</em> 2025, 16, 10264. <a href="https://doi.org/10.1038/s41467-025-65136-w" target="_blank" rel="noopener">doi:10.1038/s41467-025-65136-w</a></div>
+        <div class="pub-authors">B. Li, J. Ma, K. Yang, Y. Li, M. Ng, Y. Ma, X. An, X. Cheng, J. Mi, <b>M.-C. Tang*</b>, Y.-B. He, F. Kang</div>
+        <div class="journal"><em>Nat. Commun.</em> <b>2025</b>, <em>16</em>, 10264. <a href="https://doi.org/10.1038/s41467-025-65136-w" target="_blank" rel="noopener">doi:10.1038/s41467-025-65136-w</a></div>
+        <div class="pub-role">Co-corresponding author</div>
       </div>
       <div class="pub">
-        <div class="pub-title">High-efficiency and long-lifetime deep-blue phosphorescent OLEDs using deuterated exciplex-forming host</div>
-        <div>W. Yuan, T. Huang, J. Zhou, <b>M.-C. Tang</b>, D. Zhang, L. Duan</div>
-        <div class="journal"><em>Nat. Commun.</em> 2025, 16, 4446. <a href="https://doi.org/10.1038/s41467-025-59583-8" target="_blank" rel="noopener">doi:10.1038/s41467-025-59583-8</a></div>
+        <div class="pub-title">Highly efficient pure-blue organic light-emitting diodes based on rationally designed heterocyclic phenophosphazinine-containing emitters</div>
+        <div class="pub-authors">L. Xing, J. Wang, W.-C. Chen, B. Liu, G. Chen, X. Wang, J.-H. Tan, S. S. Chen, J.-X. Chen, S. Ji, Z. Zhao, <b>M.-C. Tang*</b>, Y. Huo</div>
+        <div class="journal"><em>Nat. Commun.</em> <b>2024</b>, <em>15</em>, 6175. <a href="https://doi.org/10.1038/s41467-024-50370-5" target="_blank" rel="noopener">doi:10.1038/s41467-024-50370-5</a></div>
+        <div class="pub-role">Corresponding author · ESI Highly Cited</div>
+      </div>
+      <div class="pub">
+        <div class="pub-title">Enhancing inter-domain connectivity by reducing fractal dimensions: the key to passivating deep traps in organic photovoltaics</div>
+        <div class="pub-authors">Y. Fu, L. Xu, Y. Li, E. J. Yang, Y. Guo, G. Cai, P. F. Chan, Y. Ke, C.-J. Su, U.-S. Jeng, P. C. Y. Chow, J.-S. Kim, <b>M.-C. Tang*</b>, X. Lu</div>
+        <div class="journal"><em>Energy Environ. Sci.</em> <b>2024</b>, <em>17</em>, 8893–8903. <a href="https://doi.org/10.1039/d4ee02961e" target="_blank" rel="noopener">doi:10.1039/d4ee02961e</a></div>
+        <div class="pub-role">Co-corresponding author</div>
       </div>
       <div class="pub">
         <div class="pub-title">Enhancing operational stability of OLEDs based on subatomic modified thermally activated delayed fluorescence compounds</div>
-        <div>S. Jung, W.-L. Cheung, S.-J. Li, M. Wang, W. Li, C. Wang, X. Song, G. Wei, Q. Song, S. S. Chen, W. Cai, M. Ng, W. K. Tang, <b>M.-C. Tang*</b></div>
-        <div class="journal"><em>Nat. Commun.</em> 2023, 14, 6481. <a href="https://doi.org/10.1038/s41467-023-42019-6" target="_blank" rel="noopener">doi:10.1038/s41467-023-42019-6</a></div>
+        <div class="pub-authors">S. Jung, W.-L. Cheung, S.-J. Li, M. Wang, W. Li, C. Wang, X. Song, G. Wei, Q. Song, S. S. Chen, W. Cai, M. Ng, W. K. Tang, <b>M.-C. Tang*</b></div>
+        <div class="journal"><em>Nat. Commun.</em> <b>2023</b>, <em>14</em>, 6481. <a href="https://doi.org/10.1038/s41467-023-42019-6" target="_blank" rel="noopener">doi:10.1038/s41467-023-42019-6</a></div>
+        <div class="pub-role">Corresponding author</div>
       </div>
+      <div class="pub">
+        <div class="pub-title">Molecular Design of Luminescent Gold(III) Emitters as Thermally Evaporable and Solution-Processable Organic Light-Emitting Device (OLED) Materials</div>
+        <div class="pub-authors"><b>M.-C. Tang</b>, M.-Y. Chan, V. W.-W. Yam</div>
+        <div class="journal"><em>Chem. Rev.</em> <b>2021</b>, <em>121</em>, 7249–7279. <a href="https://doi.org/10.1021/acs.chemrev.0c00936" target="_blank" rel="noopener">doi:10.1021/acs.chemrev.0c00936</a></div>
+        <div class="pub-role">First author · Review</div>
+      </div>
+      <div class="pub">
+        <div class="pub-title">Strategies towards rational design of gold(III) complexes for high-performance organic light-emitting devices</div>
+        <div class="pub-authors">L.-K. Li, <b>M.-C. Tang†</b>, S.-L. Lai, M. Ng, W.-K. Kwok, M.-Y. Chan, V. W.-W. Yam</div>
+        <div class="journal"><em>Nat. Photonics</em> <b>2019</b>, <em>13</em>, 185–191. <a href="https://doi.org/10.1038/s41566-018-0332-z" target="_blank" rel="noopener">doi:10.1038/s41566-018-0332-z</a></div>
+        <div class="pub-role">Co-first author</div>
+      </div>
+      <div class="pub">
+        <div class="pub-title">Realization of Thermally Stimulated Delayed Phosphorescence in Arylgold(III) Complexes and Efficient Gold(III) Based Blue-Emitting Organic Light-Emitting Devices</div>
+        <div class="pub-authors"><b>M.-C. Tang</b>, M.-Y. Leung, S.-L. Lai, M. Ng, M.-Y. Chan, V. Wing-Wah Yam</div>
+        <div class="journal"><em>J. Am. Chem. Soc.</em> <b>2018</b>, <em>140</em>, 13115–13124. <a href="https://doi.org/10.1021/jacs.8b09205" target="_blank" rel="noopener">doi:10.1021/jacs.8b09205</a></div>
+        <div class="pub-role">First author</div>
+      </div>
+      <div class="pub">
+        <div class="pub-title">Versatile Design Strategy for Highly Luminescent Vacuum-Evaporable and Solution-Processable Tridentate Gold(III) Complexes with Monoaryl Auxiliary Ligands and Their Applications for Phosphorescent Organic Light Emitting Devices</div>
+        <div class="pub-authors"><b>M.-C. Tang</b>, C.-H. Lee, S.-L. Lai, M. Ng, M.-Y. Chan, V. W.-W. Yam</div>
+        <div class="journal"><em>J. Am. Chem. Soc.</em> <b>2017</b>, <em>139</em>, 9341–9349. <a href="https://doi.org/10.1021/jacs.7b04788" target="_blank" rel="noopener">doi:10.1021/jacs.7b04788</a></div>
+        <div class="pub-role">First author</div>
+      </div>
+      <div class="pub">
+        <div class="pub-title">Bipolar Gold(III) Complexes for Solution-Processable Organic Light-Emitting Devices with a Small Efficiency Roll-Off</div>
+        <div class="pub-authors"><b>M.-C. Tang</b>, D. P.-K. Tsang, Y.-C. Wong, M.-Y. Chan, K. M.-C. Wong, V. W.-W. Yam</div>
+        <div class="journal"><em>J. Am. Chem. Soc.</em> <b>2014</b>, <em>136</em>, 17861–17868. <a href="https://doi.org/10.1021/ja510622x" target="_blank" rel="noopener">doi:10.1021/ja510622x</a></div>
+        <div class="pub-role">First author</div>
+      </div>
+      <p style="margin-top:18px;"><a class="button" style="display:inline-block; background:var(--blue); color:#fff;" href="publications.html">View Complete Publications List</a></p>
     </section>
 
 <section id="news">
