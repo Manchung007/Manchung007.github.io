@@ -6,7 +6,7 @@
   <meta name="description" content="Academic website of Prof. Kobe Man-Chung Tang, Associate Professor at Tsinghua University.">
   <title>Prof. Kobe Man-Chung Tang | Organic Optoelectronics</title>
   <style>
-    :root { --navy:#0f2744; --blue:#1769aa; --teal:#0b8a87; --ink:#233142; --muted:#607080; --paper:#ffffff; --ground:#f5f7fa; --line:#dbe3eb; --soft:#edf5fa; }
+    :root { --navy:#3f0a4c; --blue:#660874; --teal:#8e3a9c; --ink:#233142; --muted:#607080; --paper:#ffffff; --ground:#f8f5f9; --line:#e6dbe9; --soft:#f6eff7; }
     * { box-sizing:border-box; }
     html { scroll-behavior:smooth; }
     body { margin:0; font-family:Arial, Helvetica, sans-serif; color:var(--ink); background:var(--ground); line-height:1.65; }
@@ -17,7 +17,7 @@
     .nav-links a { color:var(--muted); font-size:.9rem; text-decoration:none; font-weight:600; }
     .nav-links a:hover { color:var(--blue); }
     main { max-width:1120px; margin:auto; padding:32px 24px 10px; }
-    .hero { background:linear-gradient(135deg, #102c4d 0%, #1769aa 58%, #0b8a87 120%); color:#fff; border-radius:16px; padding:54px; display:grid; grid-template-columns:1fr auto; gap:36px; align-items:center; box-shadow:0 10px 28px rgba(15,39,68,.16); }
+    .hero { background:linear-gradient(135deg, #3f0a4c 0%, #660874 58%, #8e3a9c 120%); color:#fff; border-radius:16px; padding:54px; display:grid; grid-template-columns:1fr auto; gap:36px; align-items:center; box-shadow:0 10px 28px rgba(63,10,76,.18); }
     .eyebrow { text-transform:uppercase; letter-spacing:.12em; font-weight:700; font-size:.78rem; opacity:.82; }
     h1 { margin:8px 0 8px; font-size:clamp(2rem, 4vw, 3.2rem); line-height:1.13; }
     .role { margin:0; font-size:1.08rem; font-weight:600; }
@@ -31,13 +31,13 @@
     h3 { color:var(--navy); margin:0 0 9px; font-size:1.08rem; }
     .lead { color:#3d5061; font-size:1.04rem; max-width:940px; }
     .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; margin-top:20px; }
-    .card { padding:21px; border:1px solid var(--line); border-left:4px solid var(--teal); border-radius:9px; background:#fcfdff; }
+    .card { padding:21px; border:1px solid var(--line); border-left:4px solid var(--teal); border-radius:9px; background:#fdfbfe; }
     .card p { margin:0; color:#4d5e6c; font-size:.96rem; }
     .pub { padding:18px 0; border-bottom:1px solid var(--line); }
     .pub:last-child { border-bottom:0; padding-bottom:0; }
     .pub-title { color:var(--navy); font-weight:700; }
     .pub-authors { font-size:.95rem; margin-top:4px; }
-    .pub-role { display:inline-block; margin-top:6px; font-size:.78rem; background:#eaf4fb; color:var(--navy); border-radius:4px; padding:1px 8px; }
+    .pub-role { display:inline-block; margin-top:6px; font-size:.78rem; background:#f3e9f5; color:var(--navy); border-radius:4px; padding:1px 8px; }
     .journal { font-style:italic; color:var(--blue); }
     .note { background:var(--soft); border-left:4px solid var(--blue); padding:15px 18px; border-radius:7px; color:#385069; }
     .two-col { display:grid; grid-template-columns:1.15fr .85fr; gap:28px; }
@@ -53,18 +53,22 @@
     .card figcaption, .news-card figcaption { margin-top:8px; font-size:.78rem; color:#6b7a88; line-height:1.4; }
     @media (max-width:700px){ .card figure img{height:auto;} }
     .news-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:20px; }
-    .news-card { border:1px solid var(--line); border-radius:9px; overflow:hidden; background:#fcfdff; }
+    .news-card { border:1px solid var(--line); border-radius:9px; overflow:hidden; background:#fdfbfe; }
     .news-card img { display:block; width:100%; height:240px; object-fit:cover; object-position:top; }
     .news-card .body { padding:16px 18px 18px; }
     .news-card h3 { margin:0 0 6px; font-size:1.05rem; }
     .news-card .date { font-size:.85rem; color:var(--teal); font-weight:600; margin:0 0 8px; }
     .news-card p { margin:0 0 8px; color:#4d5e6c; font-size:.95rem; }
+    .brand { display:flex; align-items:center; gap:12px; }
+    .brand-logo { height:38px; width:auto; padding-right:12px; border-right:1px solid var(--line); }
+    .hero-logo { display:block; height:60px; width:auto; margin-bottom:18px; }
+    @media (max-width:700px){ .brand-logo{height:30px;} .brand span{display:none;} .brand-logo{border-right:0;padding-right:0;} .hero-logo{height:36px;} }
   </style>
 </head>
 <body>
   <header>
     <nav class="nav">
-      <a class="brand" href="#top">Kobe Man-Chung Tang</a>
+      <a class="brand" href="#top"><img src="images/tsinghua-sigs-logo.png" alt="Tsinghua Shenzhen International Graduate School" class="brand-logo"><span>Kobe Man-Chung Tang</span></a>
       <div class="nav-links">
         <a href="#about">About</a>
         <a href="#research">Research</a>
@@ -79,6 +83,7 @@
   <main id="top">
     <section class="hero" aria-label="Profile header">
       <div>
+        <img class="hero-logo" src="images/tsinghua-sigs-logo-white.png" alt="Tsinghua Shenzhen International Graduate School">
         <div class="eyebrow">Organic Optoelectronics · Molecular Materials · Device Physics</div>
         <h1>Prof. Kobe Man-Chung Tang<br><span style="font-size:.56em;font-weight:600">鄧敏聰</span></h1>
         <p class="role">Associate Professor</p>
